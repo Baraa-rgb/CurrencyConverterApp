@@ -1,0 +1,10 @@
+## Visual Studio build outputs & user files
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+*.bak
